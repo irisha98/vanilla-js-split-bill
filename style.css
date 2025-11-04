@@ -1,0 +1,91 @@
+body{
+    background-image: url(https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+#container{
+    background-color: rgba(94,97,93,0.9);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 40px;
+    color: white;
+    box-sizing: border-box;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+    gap: 15px;
+}
+h1{
+    font-family: 'Montserrat', sans-serif;
+    color: #f7dbf0;
+    align-self: center;
+}
+input{
+    font-family: 'Montserrat', sans-serif;
+    padding: 5px;
+    
+}
+
+ #addTip, #btn {
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+#addTip {
+    background-color: #78dec7;
+}
+
+#btn {
+    background-color: #f7d8f0;
+}
+#tip{
+    font-family: 'Montserrat', sans-serif;
+    display: none;
+}
+#showTotalAmountToPay{
+    display: flex;
+}
+#billSplit , #totalTip , #totalAmount{
+    font-family: 'Montserrat', sans-serif;
+    background-color: rgba(147, 198, 142, 0.9);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+
+@media (max-width: 960px) {
+    h1{
+        font-size: 20px;
+    }
+    #showTotalAmountToPay {
+        flex-direction: row;
+    }
+
+    #billSplit, #totalTip, #totalAmount {
+        margin: 10px;
+    }
+    #addTip, #btn{
+        width: 50%;
+    }
+}
+
